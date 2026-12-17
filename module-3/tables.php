@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <!-- Kofi Pierre Takpah Souka 
-     CSD-440 Module 2- Table example using nested for loops
-     Date: 12/12/2026
+     CSD-440 Module 3- Table example using nested for loops and display the sum using a function 
+     Date: 12/16/2026
   -->
 <head>
     <meta charset="UTF-8">
